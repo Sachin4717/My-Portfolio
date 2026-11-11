@@ -271,6 +271,7 @@ body {
 }
 
 .section-title {
+    margin-top: 2rem;
     font-size: clamp(2rem, 5vw, 3.5rem);
     font-weight: 800;
     text-align: center;
@@ -495,7 +496,7 @@ body {
 /* Skills Section */
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
     gap: 3rem;
 }
 
@@ -571,7 +572,7 @@ body {
 
 .timeline-item {
     display: flex;
-    margin-bottom: 3rem;
+    margin-bottom: 2rem;
     position: relative;
 }
 
@@ -681,7 +682,7 @@ body {
 .contact-subtitle {
     font-size: 1.3rem;
     color: var(--text-secondary);
-    margin-bottom: 4rem;
+    margin-bottom: 3rem;
     max-width: 500px;
     margin-left: auto;
     margin-right: auto;
